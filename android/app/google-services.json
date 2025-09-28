@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "754563449737",
+    "project_id": "gonghakjeje",
+    "storage_bucket": "gonghakjeje.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:754563449737:android:0cd2626f165f83f5cf9758",
+        "android_client_info": {
+          "package_name": "com.example.gonghakjeje"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOBb7tTn9c4AsVV1SXMQ_yR1_ur5m4BKQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

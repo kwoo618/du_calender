@@ -1,0 +1,23 @@
+buildscript {
+    repositories {
+        google() // Google Maven 저장소
+        mavenCentral() // Maven Central 저장소
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:7.0.4' // Android Gradle Plugin
+        classpath 'com.google.gms:google-services:4.4.2' // Firebase Gradle 플러그인
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.buildDir = "../build"
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+    project.evaluationDependsOn(":app")
+}
